@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的個人主頁</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        .gradient-bg {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-5px);
+            border-color: rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="gradient-bg text-gray-100 min-h-screen">
+
+    <!-- 導航列 -->
+    <nav class="fixed w-full z-50 px-6 py-4 flex justify-between items-center bg-opacity-90 backdrop-blur-md">
+        <div class="text-2xl font-bold tracking-tighter text-blue-400">MY PORTFOLIO</div>
+        <div class="space-x-6 hidden md:flex">
+            <a href="#home" class="hover:text-blue-400 transition">首頁</a>
+            <a href="#about" class="hover:text-blue-400 transition">關於我</a>
+            <a href="#skills" class="hover:text-blue-400 transition">技能</a>
+            <a href="#contact" class="hover:text-blue-400 transition">聯絡我</a>
+        </div>
+    </nav>
+
+    <!-- 首頁區塊 -->
+    <section id="home" class="h-screen flex flex-col justify-center items-center text-center px-4">
+        <div class="mb-6 rounded-full overflow-hidden border-4 border-blue-500 w-32 h-32 md:w-48 md:h-48 shadow-2xl">
+            <img src="https://api.dicebear.com/7.x/avataaars/svg?seed=Felix" alt="我的頭像" class="w-full h-full object-cover bg-gray-800">
+        </div>
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">你好，我是 <span class="text-blue-400">[你的名字]</span></h1>
+        <p class="text-xl md:text-2xl text-gray-400 mb-8 max-w-2xl">
+            一名熱愛學習、探索新事物的數位冒險者。
+        </p>
+        <a href="#about" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-full font-bold transition-all transform hover:scale-105">
+            了解更多
+        </a>
+    </section>
+
+    <!-- 關於我區塊 -->
+    <section id="about" class="py-20 px-6 max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 text-center border-b-2 border-blue-500 pb-2 w-max mx-auto">關於我</h2>
+        <div class="glass-card p-8 rounded-2xl leading-relaxed text-lg text-gray-300">
+            <p class="mb-4">
+                這裡可以填寫你的自我介紹。例如：我目前正在學習網頁開發，對科技充滿熱情。我喜歡閱讀、旅遊，並享受解決問題的過程。
+            </p>
+            <p>
+                我的目標是成為一名優秀的開發者，並利用技術創造出對社會有價值的工具。
+            </p>
+        </div>
+    </section>
+
+    <!-- 技能區塊 -->
+    <section id="skills" class="py-20 px-6 bg-black bg-opacity-20">
+        <h2 class="text-3xl font-bold mb-12 text-center border-b-2 border-blue-500 pb-2 w-max mx-auto">我的技能</h2>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
+            <div class="glass-card p-6 rounded-xl text-center">
+                <div class="text-4xl mb-3">🎨</div>
+                <h3 class="font-bold">UI/UX 設計</h3>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center">
+                <div class="text-4xl mb-3">💻</div>
+                <h3 class="font-bold">HTML / CSS</h3>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center">
+                <div class="text-4xl mb-3">📸</div>
+                <h3 class="font-bold">攝影 / 修圖</h3>
+            </div>
+            <div class="glass-card p-6 rounded-xl text-center">
+                <div class="text-4xl mb-3">✍️</div>
+                <h3 class="font-bold">內容創作</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- 聯絡方式 -->
+    <section id="contact" class="py-20 px-6 text-center">
+        <h2 class="text-3xl font-bold mb-12 border-b-2 border-blue-500 pb-2 w-max mx-auto">聯絡我</h2>
+        <p class="text-gray-400 mb-8">如果你有任何想法或想與我合作，歡迎隨時聯絡！</p>
+        <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-8">
+            <a href="mailto:your@email.com" class="flex items-center space-x-2 text-xl hover:text-blue-400 transition">
+                <span>📧</span>
+                <span>your@email.com</span>
+            </a>
+            <div class="flex space-x-6">
+                <a href="#" class="p-3 glass-card rounded-full hover:bg-blue-600 transition">FB</a>
+                <a href="#" class="p-3 glass-card rounded-full hover:bg-pink-600 transition">IG</a>
+                <a href="#" class="p-3 glass-card rounded-full hover:bg-gray-700 transition">GH</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="py-10 text-center text-gray-500 border-t border-gray-800">
+        <p>&copy; 2024 [你的名字]. 使用 HTML & Tailwind CSS 製作</p>
+    </footer>
+
+</body>
+</html>
